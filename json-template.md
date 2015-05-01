@@ -1,0 +1,73 @@
+`{
+  {
+    "origin": "SMT",
+    "destiny": "FLO",
+    "days": ["L","M","X","J","V"],
+    "timetable":
+    [
+      {
+        "time":"05:00",
+        "branch":"ALD"
+      },
+      {
+        "time":"07:00",
+        "branch":"AUT"
+      },
+      {
+        "time":"13:00",
+        "branch":"ALD"
+      },
+      {
+        "time":"19:30",
+        "branch":"ALT"
+      },
+      {
+        "time":"20:15",
+        "branch":"ALD"
+      },
+      {
+        "time":"21:00",
+        "branch":"DFG"
+      },
+      {
+        "time":"23:00",
+        "branch":"COC"
+      }
+    ]
+  },
+  {
+    "origin":"FLO",
+    "destiny":"SMT",
+    "days": ["L","M","X","J","V"],
+    "timetable": [
+      {
+        "time":"05:00",
+        "branch":"ALD"
+      },
+      {
+        "time":"07:00",
+        "branch":"AUT"
+      },
+      {
+        "time":"13:00",
+        "branch":"ALD"
+      },
+      {
+        "time":"19:30",
+        "branch":"ALT"
+      },
+      {
+        "time":"20:15",
+        "branch":"ALD"
+      },
+      {
+        "time":"21:00",
+        "branch":"DFG"
+      },
+      {
+        "time":"23:00",
+        "branch":"COC"
+      }
+    ]
+  }
+}`
